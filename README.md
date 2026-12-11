@@ -1,50 +1,54 @@
-<!-- Header Banner -->
+<!-- Neubrutalist Hero Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181b,50:312e81,100:18181b&height=210&section=header&text=Gian%20Karlo%20Reguindin&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%E2%9C%A6%20UI%2FUX%20Designer&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Gian Karlo Reguindin Header" />
+  <img src="./assets/nb-hero.svg" width="100%" alt="Gian Karlo Reguindin — Full-Stack Web Developer and UI/UX Designer" />
 </div>
 
-<!-- Animated Typing Tagline -->
+<!-- Clickable Neubrutalist CTA Buttons -->
 <div align="center">
   <a href="https://www.reguindingiankarlo.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=3rd+Year+BS+Computer+Science+%40+Gordon+College;Building+Fast+%26+Accessible+(WCAG+2.2+AA)+Web+Apps;Privacy-First+Browser+Utilities+%26+Interactive+3D%2F2D+Experiences;Bridging+Clean+UI%2FUX+Design+with+TypeScript+Engineering" alt="Typing SVG" />
-  </a>
-</div>
-
-<br />
-
-<!-- Social Links -->
-<div align="center">
-  <a href="https://www.reguindingiankarlo.dev">
-    <img src="https://img.shields.io/badge/Portfolio-reguindingiankarlo.dev-18181b?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
+    <img src="./assets/nb-btn-portfolio.svg" height="46" alt="Portfolio — reguindingiankarlo.dev" />
+  </a>&nbsp;
   <a href="https://www.linkedin.com/in/gian-karlo-reguindin-762712349/">
-    <img src="https://img.shields.io/badge/LinkedIn-Gian%20Karlo%20Reguindin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+    <img src="./assets/nb-btn-linkedin.svg" height="46" alt="LinkedIn — Gian Karlo Reguindin" />
+  </a>&nbsp;
   <a href="mailto:reguindin.giankarlo@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-18181b?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+    <img src="./assets/nb-btn-email.svg" height="46" alt="Email Me" />
   </a>
 </div>
 
 <br />
 
----
+<!-- 01 // About Me -->
+<div align="center">
+  <img src="./assets/nb-sec-about.svg" width="100%" alt="01 About Me" />
+</div>
 
-## ✨ About Me
+<br />
 
-<img align="right" src="./assets/michele-strinova.gif" width="175" alt="Michele Strinova" />
+<img align="right" src="./assets/michele-strinova.gif" width="165" alt="Michele Strinova" />
 
 Hi there! I'm **Gian Karlo C. Reguindin** (`@Nykt04`), a 3rd Year **BS Computer Science** student at **Gordon College** who loves crafting interfaces that feel great to use and perform effortlessly under the hood.
 
-- 🎨 **Design meets Engineering:** I bridge clean **UI/UX design** with practical **full-stack TypeScript** engineering.
-- ♿ **Accessibility First:** I build fast, inclusive (**WCAG 2.2 AA**) web applications designed for real-world users and constrained networks.
-- 🛠️ **Privacy & Interactivity:** From 100% browser-local WebAssembly utilities to 3D solar systems and 16-bit pixel-art games, I love pushing what the browser can do.
-- 🎓 **Certified:** TESDA NC III in Visual Graphic Design, Fortinet NSE 1, and Cisco Networking Academy.
+- **🎨 Design meets Engineering:** I bridge clean **UI/UX design** with practical **full-stack TypeScript** engineering.
+- **♿ Accessibility First:** I build fast, inclusive (**WCAG 2.2 AA**) web applications designed for real-world users and constrained networks.
+- **🛠️ Privacy & Interactivity:** From 100% browser-local WebAssembly utilities to 3D solar systems and 16-bit pixel-art games, I love pushing what the browser can do.
+- **🎓 Certified:** TESDA NC III in Visual Graphic Design, Fortinet NSE 1, and Cisco Networking Academy.
 
 <br clear="right" />
+<br />
 
----
+<!-- 02 // Featured Projects -->
+<div align="center">
+  <img src="./assets/nb-sec-projects.svg" width="100%" alt="02 Featured Projects" />
+</div>
 
-## 🚀 Featured Projects
+<br />
+
+<img align="right" src="./assets/strinova-celestia.gif" width="130" alt="Strinova Celestia" />
+
+> **SHIPPED WORK //** Privacy-first **WebAssembly** utilities, **Dijkstra**-powered accessible indoor routing, **Three.js** 3D planetary telemetry, and **Phaser 3** pixel-art games — engineered for speed, clarity, and real users.
+
+<br clear="right" />
 
 | Project | Highlights | Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -56,7 +60,7 @@ Hi there! I'm **Gian Karlo C. Reguindin** (`@Nykt04`), a 3rd Year **BS Computer 
 | **🏛️ CCSSC Portal** | Official zero-backend static web portal and officer-handover hub for the Gordon College — College of Computer Studies Student Council (BSCS, BSIT, BSEMC). | `Astro 5` `Tailwind CSS v4` `TypeScript` `Vercel` | [Live](https://ccssc.vercel.app) · [Repo](https://github.com/Nykt04/ccssc) |
 
 <details>
-<summary><strong>📂 More Shipped Web Apps & Case Studies (Click to expand)</strong></summary>
+<summary><strong>📂 MORE SHIPPED WEB APPS & CASE STUDIES (CLICK TO EXPAND)</strong></summary>
 <br />
 
 | Project | Description | Stack | Links |
@@ -68,73 +72,102 @@ Hi there! I'm **Gian Karlo C. Reguindin** (`@Nykt04`), a 3rd Year **BS Computer 
 
 </details>
 
----
+<br />
 
-## 🧰 Tech Stack & Design Toolkit
+<!-- 03 // Tech Stack & Toolkit -->
+<div align="center">
+  <img src="./assets/nb-sec-stack.svg" width="100%" alt="03 Tech Stack and Toolkit" />
+</div>
 
-<img align="right" src="./assets/michele-michelle.gif" width="150" alt="Michele with Melonpan" />
+<br />
 
-**Languages**  
-![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=3776AB)
-![HTML5](https://img.shields.io/badge/HTML5-18181b?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-18181b?style=flat-square&logo=css&logoColor=1572B6)
-![C](https://img.shields.io/badge/C-18181b?style=flat-square&logo=c&logoColor=A8B9CC)
+<img align="right" src="./assets/michele-michelle.gif" width="155" alt="Michele with Melonpan" />
 
-**Frameworks, Backend & Cloud**  
-![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-18181b?style=flat-square&logo=nextdotjs&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-18181b?style=flat-square&logo=astro&logoColor=FF5D01)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![Node.js](https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-18181b?style=flat-square&logo=express&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-18181b?style=flat-square&logo=supabase&logoColor=3ECF8E)
-![Vercel](https://img.shields.io/badge/Vercel-18181b?style=flat-square&logo=vercel&logoColor=white)
+**`// LANGUAGES`**  
+![TypeScript](https://img.shields.io/badge/TypeScript-FFDE59?style=for-the-badge&logo=typescript&logoColor=111111)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFDE59?style=for-the-badge&logo=javascript&logoColor=111111)
+![Python](https://img.shields.io/badge/Python-FFDE59?style=for-the-badge&logo=python&logoColor=111111)
+![HTML5](https://img.shields.io/badge/HTML5-FFDE59?style=for-the-badge&logo=html5&logoColor=111111)
+![CSS3](https://img.shields.io/badge/CSS3-FFDE59?style=for-the-badge&logo=css&logoColor=111111)
+![C](https://img.shields.io/badge/C-FFDE59?style=for-the-badge&logo=c&logoColor=111111)
 
-**Interactive Graphics, Testing & Design**  
-![Three.js](https://img.shields.io/badge/Three.js-18181b?style=flat-square&logo=threedotjs&logoColor=white)
-![WebAssembly](https://img.shields.io/badge/WebAssembly-18181b?style=flat-square&logo=webassembly&logoColor=654FF0)
-![Vite](https://img.shields.io/badge/Vite-18181b?style=flat-square&logo=vite&logoColor=646CFF)
-![Vitest](https://img.shields.io/badge/Vitest-18181b?style=flat-square&logo=vitest&logoColor=6E9F18)
-![Figma](https://img.shields.io/badge/Figma-18181b?style=flat-square&logo=figma&logoColor=F24E1E)
-![Git](https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-18181b?style=flat-square&logo=github&logoColor=white)
+**`// FRAMEWORKS, BACKEND & CLOUD`**  
+![React](https://img.shields.io/badge/React-7BF1A8?style=for-the-badge&logo=react&logoColor=111111)
+![Next.js](https://img.shields.io/badge/Next.js-7BF1A8?style=for-the-badge&logo=nextdotjs&logoColor=111111)
+![Astro](https://img.shields.io/badge/Astro-7BF1A8?style=for-the-badge&logo=astro&logoColor=111111)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-7BF1A8?style=for-the-badge&logo=tailwindcss&logoColor=111111)
+![Node.js](https://img.shields.io/badge/Node.js-7BF1A8?style=for-the-badge&logo=nodedotjs&logoColor=111111)
+![Express](https://img.shields.io/badge/Express-7BF1A8?style=for-the-badge&logo=express&logoColor=111111)
+![Supabase](https://img.shields.io/badge/Supabase-7BF1A8?style=for-the-badge&logo=supabase&logoColor=111111)
+![Vercel](https://img.shields.io/badge/Vercel-7BF1A8?style=for-the-badge&logo=vercel&logoColor=111111)
+
+**`// INTERACTIVE GRAPHICS, TESTING & DESIGN`**  
+![Three.js](https://img.shields.io/badge/Three.js-C4B5FD?style=for-the-badge&logo=threedotjs&logoColor=111111)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-C4B5FD?style=for-the-badge&logo=webassembly&logoColor=111111)
+![Vite](https://img.shields.io/badge/Vite-C4B5FD?style=for-the-badge&logo=vite&logoColor=111111)
+![Vitest](https://img.shields.io/badge/Vitest-C4B5FD?style=for-the-badge&logo=vitest&logoColor=111111)
+![Figma](https://img.shields.io/badge/Figma-C4B5FD?style=for-the-badge&logo=figma&logoColor=111111)
+![Git](https://img.shields.io/badge/Git-C4B5FD?style=for-the-badge&logo=git&logoColor=111111)
+![GitHub](https://img.shields.io/badge/GitHub-C4B5FD?style=for-the-badge&logo=github&logoColor=111111)
 
 <br clear="right" />
+<br />
 
----
-
-## 📊 GitHub Analytics
-
+<!-- 04 // GitHub Analytics -->
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nykt04&show_icons=true&bg_color=18181b&title_color=818cf8&icon_color=818cf8&text_color=e4e4e7&border_color=27272a&hide_border=false" alt="Nykt04's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nykt04&layout=compact&bg_color=18181b&title_color=818cf8&text_color=e4e4e7&border_color=27272a&hide_border=false" alt="Nykt04's Top Languages" />
+  <img src="./assets/nb-sec-analytics.svg" width="100%" alt="04 GitHub Analytics" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Nykt04&background=18181b&border=27272a&ring=818cf8&fire=818cf8&currStreakLabel=e4e4e7&sideLabels=e4e4e7&currStreakNum=ffffff&sideNums=ffffff&dates=a1a1aa" alt="Nykt04's GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nykt04&show_icons=true&bg_color=FFFDF5&title_color=111111&icon_color=FF2E7E&text_color=111111&border_color=111111&border_radius=0&hide_border=false" alt="Nykt04's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nykt04&layout=compact&bg_color=FFFDF5&title_color=111111&text_color=111111&border_color=111111&border_radius=0&hide_border=false" alt="Nykt04's Top Languages" />
 </div>
 
----
+<br />
 
-## 🏆 Certifications
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Nykt04&background=FFFDF5&border=111111&border_radius=0&ring=FF2E7E&fire=FF2E7E&currStreakLabel=111111&sideLabels=111111&currStreakNum=111111&sideNums=111111&dates=333333" alt="Nykt04's GitHub Streak" />
+</div>
+
+<br />
+
+<!-- 05 // Certifications & Vibes -->
+<div align="center">
+  <img src="./assets/nb-sec-certs.svg" width="100%" alt="05 Certifications and Vibes" />
+</div>
+
+<br />
+
+<img align="right" src="./assets/elysia-clap.gif" width="145" alt="Elysia clapping for certifications" />
 
 - 🏅 **TESDA National Certificate III (NC III)** — Visual Graphic Design *(2025 – 2030)*
 - 🛡️ **Fortinet NSE 1** — Certified in Cybersecurity *(2026)*
 - 🐍 **Cisco Networking Academy** — Python Essentials 1 & 2, HTML Essentials, CSS Essentials *(2026)*
 
----
+<br clear="right" />
+<br />
 
-<!-- Fun Footer with GIF -->
+### `// VIBE_CHECK :: STICKER_WALL`
+
 <div align="center">
-  <img src="./assets/calabiyau-strinova.gif" width="130" alt="Good vibes GIF" />
-  <br />
-  <sub><strong>Thanks for stopping by! Feel free to star a repo or reach out to collaborate. ✨</strong></sub>
+
+| <img src="./assets/elysia-honkai-impact.gif" height="135" alt="Elysia designing UI" /> | <img src="./assets/kiana-kaslana-honkai-impact.gif" height="135" alt="Kiana Kaslana shipping code" /> | <img src="./assets/kiana-kiana-freak-out.gif" height="135" alt="Kiana 2AM debugging" /> | <img src="./assets/kanami-heart.gif" height="135" alt="Kanami good vibes" /> |
+| :---: | :---: | :---: | :---: |
+| `✦ DESIGNING UI` | `⚡ SHIPPING CODE` | `🔥 2AM DEBUGGING` | `💖 GOOD VIBES` |
+
 </div>
 
+<br />
+
+<!-- Neubrutalist Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181b,50:312e81,100:18181b&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/calabiyau-strinova.gif" width="120" alt="Calabiyau Strinova good vibes" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/nb-footer.svg" width="100%" alt="Thanks for stopping by - @Nykt04" />
 </div>
